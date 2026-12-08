@@ -59,6 +59,7 @@ MCP servers designed for crypto transactions, payments, and market data.
 - **[Lightning Network MCP](https://github.com/AbdelStark/lightning-mcp)** – Enables AI-driven **Bitcoin payments via Lightning Network**, supporting invoice payments and balance queries.
 - **[Zebedee ZBD MCP](https://github.com/zebedeeio/zbd-mcp-server)** – Connects AI agents to **Bitcoin Lightning** for micropayments and rewards.
 - **[Base USDC Transfer MCP](https://github.com/magnetai/mcp-free-usdc-transfer)** – AI-driven **USDC transfers on Base chain** using Coinbase MPC wallets (gas-free transfers).
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** – Official MIT MCP server (`https://imbawallet.com/mcp/docs` keyless docs + Ed25519 spend) for **USDT/TON/BTC-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards**.
 
 ---
 
