@@ -59,6 +59,7 @@ MCP servers designed for crypto transactions, payments, and market data.
 - **[Lightning Network MCP](https://github.com/AbdelStark/lightning-mcp)** – Enables AI-driven **Bitcoin payments via Lightning Network**, supporting invoice payments and balance queries.
 - **[Zebedee ZBD MCP](https://github.com/zebedeeio/zbd-mcp-server)** – Connects AI agents to **Bitcoin Lightning** for micropayments and rewards.
 - **[Base USDC Transfer MCP](https://github.com/magnetai/mcp-free-usdc-transfer)** – AI-driven **USDC transfers on Base chain** using Coinbase MPC wallets (gas-free transfers).
+- **[XSwap MCP](https://github.com/sagteam-dev/xswap)** – Non-custodial, no-account, no-KYC **crypto swap** and **crypto bridge** remote MCP server (`https://xswap.to/mcp`), REST API, and agent skill across 575+ currencies (crypto swap by MCP & crypto swap by API, plus crypto payment links).
 
 ---
 
