@@ -70,7 +70,7 @@ MCP servers providing analytics, compliance, and security insights for blockchai
 - **[Ergo Explorer MCP](https://github.com/marctheshark3/ergo-mcp)** – Queries **Ergo blockchain data**, including transaction history and forensic analysis of addresses.
 - **[Etherscan MCP](https://github.com/crazyrabbitLTC/mcp-etherscan-server)** – Fetch **Ethereum blockchain data** using Etherscan’s API, including token balances, ENS lookups, and contract interactions.
 - **[Philidor DeFi Vault Risk Analytics](https://github.com/Philidor-Labs/philidor-mcp)** – Search and score **700+ DeFi vaults** across Morpho, Aave, Spark, Yearn, Beefy, Compound, and Uniswap. Three-vector risk framework (Asset 40%, Platform 40%, Governance 20%) with Prime/Core/Edge tier classification. Remote server at [mcp.philidor.io](https://mcp.philidor.io) — no API key needed.
-
+- **[TxGuard](https://github.com/idioma/txguard)** – Remote & stdio MCP pre-sign security firewall for AI agents across **10 EVM chains + Solana**. Live transaction simulation, ERC-20 honeypot buy+sell checks, EIP-712 drainer inspection (Permit2, ERC-4337, EIP-7702, Safe MultiSend), and Solana v0/Token-2022 defense. Free verdicts + x402 USDC deep reports (https://txguard.aiutino-sfida.workers.dev/mcp).
 ---
 
 ## 💡 Contributing
