@@ -43,6 +43,7 @@ These MCP servers connect AI models directly to blockchain networks, enabling ac
 
 ## 📊 Blockchain Data
 
+- **[Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) – Search [Bitpont Earn](https://www.bitpont.com/earn/) for DeFi lending and staking opportunities by network and asset using a hosted MCP server.
 - **[CoinGecko MCP](https://github.com/Blockchain-MCPs/coingecko-mcp)** - Provides access to CoinGecko API to fetch tokens and market data.
 - **[CoinMarketCap MCP](https://github.com/anjor/coinmarket-mcp-server)** – Fetches **real-time cryptocurrency prices**, market cap, and volume data from CoinMarketCap.
 - **[CoinCap MCP](https://github.com/QuantGeekDev/coincap-mcp)** – Provides **real-time crypto market data** from the CoinCap API **without requiring an API key**.
