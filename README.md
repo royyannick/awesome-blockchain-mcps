@@ -59,6 +59,7 @@ MCP servers designed for crypto transactions, payments, and market data.
 - **[Lightning Network MCP](https://github.com/AbdelStark/lightning-mcp)** – Enables AI-driven **Bitcoin payments via Lightning Network**, supporting invoice payments and balance queries.
 - **[Zebedee ZBD MCP](https://github.com/zebedeeio/zbd-mcp-server)** – Connects AI agents to **Bitcoin Lightning** for micropayments and rewards.
 - **[Base USDC Transfer MCP](https://github.com/magnetai/mcp-free-usdc-transfer)** – AI-driven **USDC transfers on Base chain** using Coinbase MPC wallets (gas-free transfers).
+- **[NyxSynth MCP (nyxsynth-mcp)](https://github.com/NyxSynth/nyxsynth-mcp)** – Zero-dependency Python 3.12 MCP server and HTTP 402 SDK (`pip install nyxsynth-mcp`) with SQLite WAL crash-safe spend limits, allowlists, post-quantum receipts, and a 1-call kill-switch.
 
 ---
 
