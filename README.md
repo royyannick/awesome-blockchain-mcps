@@ -66,6 +66,7 @@ MCP servers designed for crypto transactions, payments, and market data.
 
 MCP servers providing analytics, compliance, and security insights for blockchain networks.
 
+- **[Aero AcePilot](https://github.com/mvrksn-cmd/acepilot-mcp)** - Read-only x402 data API for Aero Concentrated LP on Base: out-of-range watch, pulse and recenter simulations for LPs and AI agents. Non-custodial, data/analytics only, not investment advice. ([AcePilot](https://aeroacepilot.xyz))
 - **[Heurist Mesh MCP](https://github.com/heurist-network/heurist-mesh-mcp-server)** – Provides **on-chain analytics**, token metrics, and security insights for smart contracts.
 - **[Ergo Explorer MCP](https://github.com/marctheshark3/ergo-mcp)** – Queries **Ergo blockchain data**, including transaction history and forensic analysis of addresses.
 - **[Etherscan MCP](https://github.com/crazyrabbitLTC/mcp-etherscan-server)** – Fetch **Ethereum blockchain data** using Etherscan’s API, including token balances, ENS lookups, and contract interactions.
